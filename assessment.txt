@@ -1,21 +1,30 @@
              DATATYPES AND ITS DEFINITIONS
 
 JAVA SCRIPT DATATYPES:-
-              Each Programming language for web developing have their own datastructure and own sets of data types,on that javascript made their name unique with both frontend and backend code writing feature[HTML&CSS],Javascript is a web programming dynamic language with number of dynamic types,mainly the datatypes are categorized into two topics namely primitive type and non primitive type,each type sub categorized with number of sub types
+ Each Programming language for web developing have their own datastructure and own sets of data types
+ on that javascript made their name unique with both frontend and backend code writing feature[HTML&CSS]
+ Javascript is a web programming dynamic language with number of dynamic types
+ mainly the datatypes are categorized into two topics namely primitive type and non primitive type
+ each type sub categorized with number of sub types
 
 Category:-
-       Primitive 
+    Primitive 
 Non-primitive
 
+
+
 Primitive Type:-
-                   Primitive datatypes are basic and simple represents  single,immutable value can’t be classified as object,primitive sub-categorized in 7 data types namely
-String
-Number
-BIGINT
-Boolean
-Undefined
-Null
-symbol
+Primitive datatypes are basic and simple represents  single
+immutable value can’t be classified as object
+primitive sub-categorized into 7 data types namely
+
+>String
+>Number
+>BIGINT
+?Boolean
+>Undefined
+>Null
+>symbol
 
 Definition:-
 
@@ -26,6 +35,7 @@ EXAMPLE: LET A = “DK”:
 2.Number:-                 
 Number data types represents numerical values,it may be number,decimal or floating point numbers
 EXAMPLE: LET Num = 25
+
 3.BigInt :- 
               BigInt is a new type which represents large integers to store where number type end with……. Whereas bigint end with N at the end of integral value
 EXAMPLE: LET A = 11222233475858n
@@ -52,11 +62,17 @@ Symbols is immutable and unique datatype,used to store anonymous and unique valu
 EXAMPLE: sym1 =symbol()
 Sym2 =symbol(‘foo’)
 
-NON-PRIMITIVE TYPES
-NON-PRIMITIVE Data types are complex data types that represents collection of values,non primitive stores data as heap which is large in size compared to primitive and slow to access,non primitive data are mutable can be changed even after the value of the object has been created,Non primitive sub categorized into 3 or more sub types namely
-Object
-Array
-Function
+
+
+NON-PRIMITIVE TYPES:-
+NON-PRIMITIVE Data types are complex data types that represents collection of values
+non primitive stores data as heap which is large in size compared to primitive and slow to access
+non primitive data are mutable can be changed even after the value of the object has been created
+Non primitive sub categorized into 3 or more sub types namely
+
+>Object
+>Array
+>Function
 
 Definition
 OBJECT:-
